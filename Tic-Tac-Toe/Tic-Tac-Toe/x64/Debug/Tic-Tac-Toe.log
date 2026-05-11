@@ -1,0 +1,16 @@
+﻿  Source.cpp
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(72,24): warning C4566: character represented by universal-character-name '\u2717' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(203,20): warning C4566: character represented by universal-character-name '\u2717' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(224,12): warning C4566: character represented by universal-character-name '\u2554' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(224,12): warning C4566: character represented by universal-character-name '\u2550' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(224,12): warning C4566: character represented by universal-character-name '\u2557' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(225,12): warning C4566: character represented by universal-character-name '\u2551' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(226,12): warning C4566: character represented by universal-character-name '\u2551' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(227,12): warning C4566: character represented by universal-character-name '\u255A' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(227,12): warning C4566: character represented by universal-character-name '\u2550' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(227,12): warning C4566: character represented by universal-character-name '\u255D' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(236,16): warning C4566: character represented by universal-character-name '\u2550' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(242,16): warning C4566: character represented by universal-character-name '\u2550' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(242,61): warning C4566: character represented by universal-character-name '\U0001F389' cannot be represented in the current code page (1252)
+D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\Tic-Tac-Toe\Source.cpp(242,61): warning C4566: character represented by universal-character-name '\u2550' cannot be represented in the current code page (1252)
+  Tic-Tac-Toe.vcxproj -> D:\Tic-Tac-Toe-Mini-Game\Tic-Tac-Toe\x64\Debug\Tic-Tac-Toe.exe
